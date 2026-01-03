@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+           
+   <div class="form">
+      <h2>Registration Form</h2>
+    <form>
+        <div>
+        <label for="fname">First Name : </label>
+        <input type="text" placeholder="Enter Your Name" >
+    </div>
+    <br/>
+        <div>
+        <label for="lname">Last Name : </label>
+        <input type="text" placeholder="Enter Your LastName" >
+    </div>
+      <br/>
+        <div>
+        <label for="email">Email : </label>
+        <input type="email" placeholder="Enter Your Email" >
+    </div>
+      <br/>
+        <div>
+        <label for="password">Password : </label>
+        <input type="password" placeholder="Enter Your Password">
+    </div>
+      <br/>
+        <div>
+        <label for="gender">Gender : </label>
+        <input type="radio" name="gender" value="male">Male
+        <input type="radio" name="gender" value="female">Female
+        <input type="radio" name="gender" value="common">Common
+    </div>
+      <br/>
+        <div>
+            <label for="select">   Select Your course :</label>
+        <select name="course" id="courses" > 
+          
+            <option value="html">HTML</option>  
+            <option value="css">CSS</option>
+            <option value="bootstrap">Bootstrap</option>
+            <option value="reactjs">React JS</option>
+            <option value="javascript">Javascript</option>
+        </select>
+    </div>
+      <br/>     
+    <div>
+        <textarea cols="35" rows="6" >Ask Question?</textarea>
+    </div>  <br/>
+    <div>
+    <button class="btn" onclick="handleSubmit(event)">Submit</button>
+    </div>
+    </form>
+   </div>
+
+
+     
+
+
+
+
+
+<script src="./script.js"></script>
+</body>
+</html>

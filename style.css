@@ -1,0 +1,40 @@
+*{
+  margin : 0 ;
+  padding : 0 ;
+  box-sizing : border-box ;
+}
+body{
+    background-color:#9e9999;
+}
+.form{
+        width:300px;
+        min-height:450px;
+        background-color:#923333;
+        margin: 60px auto;
+        border-radius:10px;
+        box-shadow:3px 3px 10px rgba(0,0,0,0.3);
+}
+.form h2{
+    text-align:center;
+    padding:20px 0px ;
+    color:#fff;
+}
+
+form{
+    text-align:center;
+    color:#fff;
+    font-size:18px; 
+}
+
+.btn{
+    padding:10px 20px;
+    font-size:14px;
+    margin-bottom:10px;
+    background-color:rgb(0, 0, 248);
+    color:#fff;
+    border:none;
+    border-radius:5px;
+}
+.btn:hover{
+    background-color:rgb(7, 7, 7);
+}
